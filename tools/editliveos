@@ -353,7 +353,7 @@ parser.add_argument('--dracut-args', dest='dracut_args', default='',
                       'mdadmconf=no\n'
                       'lvmconf=no\n'
                       'compress=xz\n'
-                      'add_dracutmodules+=" livenet dmsquash-live dmsquash-live-ntfs convertfs pollcdrom qemu qemu-net "\n'
+                      'add_dracutmodules+=" livenet dmsquash-live dmsquash-live-ntfs convertfs qemu qemu-net "\n'
                       'omit_dracutmodules+=" plymouth "\n'
                       'hostonly=no\n'
                       'early_microcode=no\n ')

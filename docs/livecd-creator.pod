@@ -94,7 +94,7 @@ arguments will be appended to the default set (superseding any there by default)
   mdadmconf=no
   lvmconf=no
   compress=zstd
-  add_dracutmodules+=" livenet dmsquash-live dmsquash-live-autooverlay dmsquash-live-ntfs overlayfs convertfs pollcdrom qemu qemu-net "
+  add_dracutmodules+=" livenet dmsquash-live dmsquash-live-autooverlay dmsquash-live-ntfs overlayfs convertfs qemu qemu-net "
   hostonly=no
   early_microcode=no
 

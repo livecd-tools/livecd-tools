@@ -96,7 +96,7 @@ def parse_options(args):
                            "mdadmconf=no "
                            "lvmconf=no "
                            "compress=xz "
-                           "add_dracutmodules+=\" livenet dmsquash-live dmsquash-live-ntfs convertfs pollcdrom qemu qemu-net \" "
+                           "add_dracutmodules+=\" livenet dmsquash-live dmsquash-live-ntfs convertfs qemu qemu-net \" "
                            "omit_dracutmodules+=\" plymouth \" "
                            "hostonly=no "
                            "early_microcode=no ")
