@@ -334,7 +334,7 @@ mdadmconf=no
 lvmconf=no
 compress=""" + self.compress_args + """
 add_dracutmodules+=" livenet dmsquash-live dmsquash-live-autooverlay \
-dmsquash-live-ntfs overlayfs convertfs pollcdrom qemu qemu-net "
+dmsquash-live-ntfs overlayfs convertfs qemu qemu-net "
 hostonly=no
 early_microcode=no
 """ + args[1:]
